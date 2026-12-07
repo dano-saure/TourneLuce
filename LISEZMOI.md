@@ -16,8 +16,12 @@ Un dépôt public rend l'app visible par toute personne qui a l'adresse. Les don
 ## L'installer sur Android sans APK
 Ouvre l'adresse dans Chrome, menu **⋮ > Installer l'application** (ou « Ajouter à l'écran d'accueil »).
 
-## Mettre à jour
-Remplace les fichiers du dépôt par la nouvelle version : l'app se met à jour à la prochaine ouverture avec du réseau.
+## Mettre à jour sans perdre les données
+Dans le même dépôt : **Add file > Upload files**, dépose les nouveaux fichiers (mêmes noms : ils remplacent les anciens), puis **Commit changes**. L'app se met à jour à la prochaine ouverture avec du réseau, et la progression reste dans le téléphone.
+Ne renomme pas le dépôt et ne supprime pas l'icône de l'écran d'accueil : la progression est liée à l'adresse de l'app. Avec un compte e-mail, elle est aussi sauvegardée en ligne.
+
+## Agenda synchronisé (1.4)
+L'abonnement au Calendrier iPhone et l'import des cours du studio passent par un petit service gratuit (Cloudflare Workers, fichier `worker.js` fourni à part). Une fois installé, colle son adresse dans **Moi (en haut à droite) > Réglages techniques**.
 
 ## Transférer une progression
-Dans l'onglet **Moi** : « Copier mes données » sur l'ancienne version, puis « Importer une sauvegarde » sur la nouvelle.
+Dans **Moi** (en haut à droite) : « Copier mes données » sur l'ancienne version, puis « Importer une sauvegarde » sur la nouvelle.
